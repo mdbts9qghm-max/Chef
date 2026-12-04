@@ -31,57 +31,57 @@ vorrat:
   haltbar_bis: '2026-11-22'
   aus: KW-47-2026
 - zutat: Banane geschält
-  g: 330
-  haltbar_bis: '2026-12-02'
-  aus: KW-48-2026
+  g: 100
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
 - zutat: Chiliflocken
-  g: 22
-  haltbar_bis: '2027-11-29'
-  aus: KW-48-2026
+  g: 19
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Currypulver
-  g: 46
-  haltbar_bis: '2027-11-23'
-  aus: KW-48-2026
+  g: 42
+  haltbar_bis: '2027-12-04'
+  aus: KW-49-2026
 - zutat: Ei Gr. M ohne Schale
-  g: 75
-  haltbar_bis: '2026-12-20'
-  aus: KW-48-2026
+  g: 45
+  haltbar_bis: '2026-12-26'
+  aus: KW-49-2026
 - zutat: Eiklar flüssig
-  g: 50
-  haltbar_bis: '2026-11-30'
-  aus: KW-48-2026
+  g: 325
+  haltbar_bis: '2026-12-08'
+  aus: KW-49-2026
 - zutat: Erdnussbutter 100 % Erdnüsse
-  g: 142
-  haltbar_bis: '2027-02-22'
-  aus: KW-48-2026
+  g: 18
+  haltbar_bis: '2027-03-04'
+  aus: KW-49-2026
 - zutat: Erythrit
-  g: 68
-  haltbar_bis: '2027-11-29'
-  aus: KW-48-2026
+  g: 478
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Feta 45 % Fett i. Tr.
-  g: 58
-  haltbar_bis: '2026-12-01'
-  aus: KW-48-2026
+  g: 108
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
 - zutat: Frühlingszwiebeln
   g: 50
   haltbar_bis: '2026-12-04'
   aus: KW-48-2026
 - zutat: Garam Masala
-  g: 24
-  haltbar_bis: '2027-11-23'
-  aus: KW-48-2026
+  g: 18
+  haltbar_bis: '2027-12-04'
+  aus: KW-49-2026
 - zutat: Heidelbeeren TK
   g: 180
   haltbar_bis: '2027-02-27'
   aus: KW-48-2026
 - zutat: Himbeeren TK
-  g: 203
-  haltbar_bis: '2027-02-27'
-  aus: KW-48-2026
+  g: 236
+  haltbar_bis: '2027-03-05'
+  aus: KW-49-2026
 - zutat: Ingwer frisch
-  g: 1
-  haltbar_bis: '2026-12-13'
-  aus: KW-48-2026
+  g: 91
+  haltbar_bis: '2026-12-18'
+  aus: KW-49-2026
 - zutat: Kabeljaufilet roh
   g: 62
   haltbar_bis: '2027-02-13'
@@ -91,141 +91,141 @@ vorrat:
   haltbar_bis: '2026-11-26'
   aus: KW-48-2026
 - zutat: Kidneybohnen abgetropft
-  g: 50
-  haltbar_bis: '2026-11-28'
-  aus: KW-48-2026
+  g: 175
+  haltbar_bis: '2026-12-05'
+  aus: KW-49-2026
 - zutat: Knoblauch
-  g: 51
-  haltbar_bis: '2026-12-29'
-  aus: KW-48-2026
+  g: 8
+  haltbar_bis: '2027-01-04'
+  aus: KW-49-2026
 - zutat: Kokosmilch light
   g: 200
   haltbar_bis: '2026-11-18'
   aus: KW-46-2026
 - zutat: Kreuzkümmel gemahlen
-  g: 38
-  haltbar_bis: '2027-11-27'
-  aus: KW-48-2026
+  g: 28
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Lachsfilet ohne Haut roh
-  g: 50
-  haltbar_bis: '2027-02-23'
-  aus: KW-48-2026
+  g: 175
+  haltbar_bis: '2027-02-28'
+  aus: KW-49-2026
 - zutat: Lasagneplatten ungekocht
   g: 390
   haltbar_bis: '2027-10-30'
   aus: KW-44-2026
 - zutat: Magerquark
-  g: 262
-  haltbar_bis: '2026-12-03'
-  aus: KW-48-2026
+  g: 32
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
 - zutat: Mais abgetropft
-  g: 165
-  haltbar_bis: '2026-11-28'
-  aus: KW-48-2026
+  g: 240
+  haltbar_bis: '2026-12-05'
+  aus: KW-49-2026
 - zutat: Mandeln gehobelt
-  g: 16
-  haltbar_bis: '2027-02-26'
-  aus: KW-48-2026
+  g: 154
+  haltbar_bis: '2027-03-05'
+  aus: KW-49-2026
 - zutat: Milch 1,5 % Fett
-  g: 162
-  haltbar_bis: '2026-12-03'
-  aus: KW-48-2026
+  g: 397
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
 - zutat: Mozzarella light
-  g: 37
-  haltbar_bis: '2026-11-30'
-  aus: KW-48-2026
+  g: 62
+  haltbar_bis: '2026-12-04'
+  aus: KW-49-2026
 - zutat: Oregano getrocknet
-  g: 4
-  haltbar_bis: '2027-11-28'
-  aus: KW-48-2026
+  g: 14
+  haltbar_bis: '2027-12-02'
+  aus: KW-49-2026
 - zutat: Paprika rot
   g: 75
-  haltbar_bis: '2026-11-23'
-  aus: KW-47-2026
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
 - zutat: Paprikapulver edelsüß
-  g: 18
-  haltbar_bis: '2027-11-27'
-  aus: KW-48-2026
+  g: 48
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Parmesan gerieben
   g: 8
   haltbar_bis: '2026-11-28'
   aus: KW-46-2026
 - zutat: Petersilie frisch
-  g: 15
-  haltbar_bis: '2026-12-01'
-  aus: KW-48-2026
+  g: 8
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
 - zutat: Pfeffer schwarz gemahlen
-  g: 39
-  haltbar_bis: '2027-11-28'
-  aus: KW-48-2026
+  g: 36
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Putenhackfleisch roh
-  g: 25
-  haltbar_bis: '2026-11-29'
-  aus: KW-48-2026
+  g: 125
+  haltbar_bis: '2026-12-05'
+  aus: KW-49-2026
 - zutat: Reibekäse light
-  g: 145
-  haltbar_bis: '2026-11-30'
-  aus: KW-48-2026
+  g: 152
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
 - zutat: Rinderhackfleisch 5 % Fett roh
-  g: 160
-  haltbar_bis: '2026-11-18'
-  aus: KW-47-2026
-- zutat: Salatgurke
-  g: 210
-  haltbar_bis: '2026-11-29'
-  aus: KW-48-2026
-- zutat: Salz
-  g: 352
-  haltbar_bis: '2054-04-15'
-  aus: KW-48-2026
-- zutat: Sesamöl geröstet
-  g: 56
-  haltbar_bis: '2027-05-28'
-  aus: KW-48-2026
-- zutat: Skyr natur
-  g: 7
-  haltbar_bis: '2026-12-03'
-  aus: KW-48-2026
-- zutat: Sriracha
-  g: 185
-  haltbar_bis: '2027-05-28'
-  aus: KW-48-2026
-- zutat: Tomaten
-  g: 360
-  haltbar_bis: '2026-11-30'
-  aus: KW-48-2026
-- zutat: Vollkorntoast
   g: 280
-  haltbar_bis: '2026-12-02'
-  aus: KW-48-2026
+  haltbar_bis: '2026-12-06'
+  aus: KW-49-2026
+- zutat: Salatgurke
+  g: 275
+  haltbar_bis: '2026-12-04'
+  aus: KW-49-2026
+- zutat: Salz
+  g: 315
+  haltbar_bis: '2054-04-21'
+  aus: KW-49-2026
+- zutat: Sesamöl geröstet
+  g: 26
+  haltbar_bis: '2027-05-29'
+  aus: KW-49-2026
+- zutat: Skyr natur
+  g: 72
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
+- zutat: Sriracha
+  g: 148
+  haltbar_bis: '2027-05-29'
+  aus: KW-49-2026
+- zutat: Tomaten
+  g: 15
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
+- zutat: Vollkorntoast
+  g: 40
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
 - zutat: Weizen-Tortilla-Wraps
-  g: 122
-  haltbar_bis: '2026-11-30'
-  aus: KW-48-2026
+  g: 29
+  haltbar_bis: '2026-12-07'
+  aus: KW-49-2026
 - zutat: Whey Protein Schoko
-  g: 5
-  haltbar_bis: '2027-11-28'
-  aus: KW-48-2026
+  g: 785
+  haltbar_bis: '2027-12-04'
+  aus: KW-49-2026
 - zutat: Whey Protein Vanille
-  g: 517
-  haltbar_bis: '2027-11-29'
-  aus: KW-48-2026
+  g: 212
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Zartbitterschokolade 70 %
-  g: 20
-  haltbar_bis: '2027-05-27'
-  aus: KW-48-2026
+  g: 38
+  haltbar_bis: '2027-06-01'
+  aus: KW-49-2026
 - zutat: Zimt gemahlen
-  g: 19
-  haltbar_bis: '2027-11-28'
-  aus: KW-48-2026
+  g: 13
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Zitronensaft
-  g: 68
-  haltbar_bis: '2027-01-28'
-  aus: KW-48-2026
+  g: 7
+  haltbar_bis: '2027-02-03'
+  aus: KW-49-2026
 - zutat: Zwiebel
-  g: 50
-  haltbar_bis: '2026-12-28'
-  aus: KW-48-2026
+  g: 480
+  haltbar_bis: '2027-01-04'
+  aus: KW-49-2026
 - zutat: Apfel
   g: 320
   haltbar_bis: '2026-12-12'
@@ -239,17 +239,17 @@ vorrat:
   haltbar_bis: '2026-11-20'
   aus: KW-47-2026
 - zutat: Butter
-  g: 189
-  haltbar_bis: '2026-12-29'
-  aus: KW-48-2026
+  g: 126
+  haltbar_bis: '2027-01-04'
+  aus: KW-49-2026
 - zutat: Frischkäse light
-  g: 110
-  haltbar_bis: '2026-12-04'
-  aus: KW-48-2026
+  g: 135
+  haltbar_bis: '2026-12-10'
+  aus: KW-49-2026
 - zutat: Gehackte Tomaten Dose
   g: 50
-  haltbar_bis: '2026-12-01'
-  aus: KW-48-2026
+  haltbar_bis: '2026-12-08'
+  aus: KW-49-2026
 - zutat: Gemüsebrühe zubereitet
   g: 5850
   haltbar_bis: '2027-11-12'
@@ -259,17 +259,17 @@ vorrat:
   haltbar_bis: '2026-11-14'
   aus: KW-46-2026
 - zutat: Kartoffeln festkochend roh
-  g: 770
-  haltbar_bis: '2026-12-08'
-  aus: KW-48-2026
+  g: 775
+  haltbar_bis: '2026-12-19'
+  aus: KW-49-2026
 - zutat: Knuspermüsli
-  g: 230
-  haltbar_bis: '2027-01-28'
-  aus: KW-48-2026
+  g: 155
+  haltbar_bis: '2027-02-03'
+  aus: KW-49-2026
 - zutat: Paniermehl
-  g: 215
-  haltbar_bis: '2027-11-23'
-  aus: KW-48-2026
+  g: 170
+  haltbar_bis: '2027-12-03'
+  aus: KW-49-2026
 - zutat: Putenbrustfilet roh
   g: 130
   haltbar_bis: '2026-11-29'
@@ -283,21 +283,21 @@ vorrat:
   haltbar_bis: '2027-11-27'
   aus: KW-48-2026
 - zutat: Milchreis ungekocht
-  g: 182
-  haltbar_bis: '2027-11-24'
-  aus: KW-48-2026
+  g: 12
+  haltbar_bis: '2027-11-30'
+  aus: KW-49-2026
 - zutat: Sauerkirschen Glas abgetropft
-  g: 38
-  haltbar_bis: '2026-11-28'
-  aus: KW-48-2026
+  g: 15
+  haltbar_bis: '2026-12-09'
+  aus: KW-49-2026
 - zutat: Weichweizengrieß
-  g: 182
-  haltbar_bis: '2027-11-28'
-  aus: KW-48-2026
+  g: 117
+  haltbar_bis: '2027-12-05'
+  aus: KW-49-2026
 - zutat: Kartoffelgnocchi Kühlregal
-  g: 257
-  haltbar_bis: '2026-12-01'
-  aus: KW-48-2026
+  g: 262
+  haltbar_bis: '2026-12-05'
+  aus: KW-49-2026
 - zutat: Schweinefilet roh
   g: 200
   haltbar_bis: '2026-11-22'
@@ -308,3 +308,4 @@ reste_uebernommen:
 - KW-46-2026
 - KW-47-2026
 - KW-48-2026
+- KW-49-2026
